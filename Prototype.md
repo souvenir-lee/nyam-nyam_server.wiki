@@ -3,7 +3,7 @@
 #### 최종작성일 : 20.10.12
 
 ## 로그인 및 회원가입
-<img src="images/prototype/login-signup.jpg" width="800" />
+<img src="images/prototype/login_signup.jpg" width="800" />
 
 ## 매출 예측 페이지
 <img src="images/prototype/prediction.jpg" width="400" />
